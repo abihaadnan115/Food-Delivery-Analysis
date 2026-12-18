@@ -7,7 +7,7 @@ st.set_page_config(
     page_title="Food Delivery Dashboard",
     page_icon="🍔",
     layout="wide")
-df = pd.read_csv("food_delivery_orders.csv")
+df = pd.read_csv("food_delivery_orders_clean.csv")
 st.title("🍔 Food Delivery Analysis Dashboard")
 st.markdown("### Interactive Food Delivery Data Analysis")
 st.sidebar.header("Filters")
